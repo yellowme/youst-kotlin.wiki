@@ -1,3 +1,3 @@
-# Welcome to the Youst wiki!
+# Content
 
 - [Building Universal APK for bundled app]()
